@@ -40,4 +40,9 @@ public class Test {
 	public String deleteUser(@PathVariable Long id) {
 		return "User Deleted: " + id;
 	}
+	
+	public String test1 () {
+		return "test";
+	}
+	
 }
