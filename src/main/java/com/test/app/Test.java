@@ -48,7 +48,5 @@ public class Test {
 	public String test2 () {
 		return "test";
 	}
-	public String test3 () {
-		return "test";
-	}
+	
 }
