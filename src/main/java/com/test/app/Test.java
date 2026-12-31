@@ -45,8 +45,6 @@ public class Test {
 		return "test";
 	}
 	
-	public String test2 () {
-		return "test";
-	}
+
 	
 }
